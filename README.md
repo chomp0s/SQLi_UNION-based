@@ -22,7 +22,7 @@ The objective was to determine if the login form is susceptible to SQL injection
 
 ## 🚨 Impact & Risk
 
-*   **Severity:** 🔴 Critical
+*   **Severity:** 🟡 Medium
 *   **CWE:** [CWE-89](https://cwe.mitre.org/data/definitions/89.html) (Improper Neutralization of Special Elements used in an SQL Command)
 *   **Impact:** Full authentication bypass, arbitrary database extraction (data breach), and Denial of Service (DoS) via API destabilization.
 
